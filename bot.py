@@ -17,7 +17,7 @@ GAMES = [
     "Brawl Stars", "Goat Simulator 3", "Mario Kart World", "Red Dead Redemption 2",
     "Rocket League", "Fall Guys", "Peak", "Ready Or Not", "SpeedRunners",
     "Ultimate Chicken Horse", "Terraria", "Overwatch", "Euro Truck Simulator",
-    "Rematch", "Subnautica 2", "Eldenring / Nightreign", "Wordle",
+    "Rematch", "Subnautica 2", "Eldenring / Nightreign", "Wordle", "Meccha Chameleon"
 ]
 
 GAMES_PER_MESSAGE = 5
