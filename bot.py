@@ -18,7 +18,7 @@ GAMES = [
     "Rocket League", "Fall Guys", "Peak", "Ready Or Not", "SpeedRunners",
     "Ultimate Chicken Horse", "Terraria", "Overwatch", "Euro Truck Simulator",
     "Rematch", "Subnautica 2", "Eldenring / Nightreign", "Wordle", "Meccha Chameleon",
-    "Big Walk", "Tabletop Simulator", "League Of Legends", "Deadlock"
+    "Big Walk", "Tabletop Simulator", "League Of Legends", "Deadlock", "STRAFTAT"
 ]
 
 GAMES_PER_MESSAGE = 5
